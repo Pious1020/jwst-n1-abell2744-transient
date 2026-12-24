@@ -1,0 +1,30 @@
+{
+  "title": "JWST/NIRCam November 2026 point-source transient candidate N1 in the Abell 2744 field (unrefereed)",
+  "upload_type": "software",
+  "description": "<p>Archival candidate transient <b>N1</b> (RA <code>00:14:27.602</code>, Dec <code>-30:29:57.90</code> / <code>3.615009, -30.499415</code> J2000, &plusmn;0.03&quot; per axis) found in public <b>JWST/NIRCam</b> parallel images of programme <b>GO 10790 (LAPIS, PI Tacchella)</b> on <b>7 and 13 November 2026</b>, absent from <b>GO 2561 (UNCOVER)</b> images of 31 July 2023 and 31 July 2024 (5&sigma; limits: F200W &gt; 29.1 AB, F444W &gt; 28.8 AB).</p><p><b>Detection:</b> crisp point source in all 16 single exposures (S/N 6&ndash;21) across two visits, three filters (F200W, F356W, F444W), and three detectors (NRCB2, NRCB4, NRCBLONG), on a faint galaxy (F200W = 28.5 AB, ~14 nJy). Star-profile difference photometry (July 2024 subtracted): 2026-11-07 00:44 UT F200W = 26.27 &plusmn; 0.05 AB (112 &plusmn; 5 nJy), F444W = 26.8 &plusmn; 0.1 AB (71 &plusmn; 7 nJy); 2026-11-13 21:02 UT F200W = 26.40 &plusmn; 0.05 AB (100 &plusmn; 5 nJy), F356W = 26.55 &plusmn; 0.06 AB (87 &plusmn; 5 nJy) &mdash; ~11% fainter in F200W over 6.85 d. Apertures read 5&ndash;17% fainter.</p><p><b>Motion &amp; checks:</b> shift against 9&ndash;10 galaxies over 6.85 d is E &minus;1.9 &plusmn; 3.6 mas, N &minus;0.1 &plusmn; 2.7 mas (&lt;13 mas at 3&sigma;), excluding solar-system bodies (JWST moved ~0.12 AU). Likely a supernova (loose photometric z ~ 1&ndash;3) or nuclear flare; <b>no spectrum, type and redshift unknown</b>.</p><p><b>Prior-claim checks (24 Dec 2026):</b> live TNS (<code>wis-tns.org</code>, 5&quot;, all time): <code>No results found</code>; NASA ADS full text (<code>GO 10790</code>/<code>LAPIS</code> + <code>Abell 2744</code>): 0 hits; Skydex live index (2,382 entries) &amp; <code>rubin.community</code>: 0 hits; arXiv/Zenodo/OpenAlex/GitHub/VSX (22 Dec 2026): 0 hits. SIMBAD was down on 24 Dec 2026. Public JWST data (GO 10790, GO 2561); AI-assisted search, photometry, and packaging (Claude, Anthropic; Gemini, Google Antigravity).</p>",
+  "creators": [
+    {
+      "name": "Singh, Piousvir"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "JWST",
+    "NIRCam",
+    "Abell 2744",
+    "transient",
+    "supernova candidate",
+    "GO 10790",
+    "LAPIS",
+    "UNCOVER",
+    "archival astronomy"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://arxiv.org/abs/2608.20781",
+      "relation": "cites",
+      "scheme": "url"
+    }
+  ]
+}

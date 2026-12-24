@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it alongside JWST/NIRCam public programmes GO 10790 (LAPIS, PI Tacchella) and GO 2561 (UNCOVER)."
+title: "JWST/NIRCam November 2026 point-source transient candidate N1 in the Abell 2744 field"
+type: software
+authors:
+  - family-names: "Singh"
+    given-names: "Piousvir"
+license: MIT
+date-released: "2026-12-24"
+version: "0.1.0"
+keywords:
+  - JWST
+  - NIRCam
+  - Abell 2744
+  - transient
+  - supernova candidate
+  - archival astronomy
+abstract: "Archival discovery of point-source transient candidate N1 (00:14:27.602, -30:29:57.90 J2000) in public JWST/NIRCam GO 10790 (LAPIS) images of 7 and 13 Nov 2026 (16/16 single exposures, F200W 26.27 -> 26.40 AB, absent in 2023/2024 UNCOVER to ~29 AB). Unrefereed; no spectrum; AI-assisted analysis."
